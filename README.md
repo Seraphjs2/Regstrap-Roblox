@@ -36,9 +36,10 @@ Regstrap is an Android companion app for Roblox that automatically detects when 
 
 1. Download the latest APK from the **Releases** section.
 2. Install the APK.
-3. Grant the required permissions.
-4. *(Optional)* Connect your Discord account to enable Rich Presence.
-5. Launch Roblox.
+3. A Google Play Protect notification will appear. If this notification appears, tap "More details" and then "Install anyway". Regstrap is a secure application; we do not collect data or share it with third parties.
+4. Grant the required permissions.
+5. *(Optional)* Connect your Discord account to enable Rich Presence.
+6. Launch Roblox.
 
 ## Permissions
 
