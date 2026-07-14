@@ -1,3 +1,14 @@
 ## What's Changed
 
 Update verification was added
+
+# v1.1.0
+- Completely redesigned interface with a modern and cleaner look.
+- New navigation drawer (hamburger menu).
+- Added Appearance settings.
+- Added support for multiple themes.
+- Added English and Spanish language support.
+- New About section with application information.
+- Improved welcome experience and animations.
+- General UI/UX improvements throughout the application.
+- Various bug fixes and performance improvements
